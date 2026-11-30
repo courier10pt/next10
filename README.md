@@ -1,6 +1,6 @@
 # next10
 
-Cross-platform rewrite of [next](../next) — a DJ companion for Native Instruments Traktor collections —
+Cross-platform rewrite of next — a DJ companion for Native Instruments Traktor collections —
 on .NET 10 and Avalonia.
 
 ## Run
