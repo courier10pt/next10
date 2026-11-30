@@ -1,0 +1,22 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:Next.App.ViewModels"
+        x:Class="Next.App.Views.MainWindow"
+        x:DataType="vm:MainWindowViewModel"
+        Icon="/Assets/avalonia-logo.ico"
+        Width="1200" Height="760" MinWidth="700" MinHeight="450"
+        Title="next">
+
+    <DockPanel>
+        <Border DockPanel.Dock="Top" Padding="12,8" Background="{DynamicResource SystemControlBackgroundChromeMediumLowBrush}">
+            <DockPanel>
+                <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" Spacing="6">
+                    <Button Content="Search" Command="{Binding ShowSearchCommand}" />
+                    <Button Content="Settings" Command="{Binding OpenSettingsCommand}" />
+                </StackPanel>
+                <TextBlock Text="next" Classes="h1" VerticalAlignment="Center" />
+            </DockPanel>
+        </Border>
+        <ContentControl Content="{Binding CurrentPage}" Margin="12" />
+    </DockPanel>
+</Window>

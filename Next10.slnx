@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Next.App/Next.App.csproj" />
+    <Project Path="src/Next.Core/Next.Core.csproj" />
+    <Project Path="src/Next.Session/Next.Session.csproj" />
+    <Project Path="src/Next.Store/Next.Store.csproj" />
+    <Project Path="src/Next.Traktor/Next.Traktor.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Next.Tests/Next.Tests.csproj" />
+  </Folder>
+</Solution>

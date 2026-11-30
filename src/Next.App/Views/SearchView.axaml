@@ -1,0 +1,67 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:Next.App.ViewModels"
+             x:Class="Next.App.Views.SearchView"
+             x:DataType="vm:SearchViewModel">
+    <Grid>
+        <!-- Loading / error -->
+        <StackPanel IsVisible="{Binding !IsReady}" MaxWidth="700" HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="8">
+            <TextBlock Text="Loading library…" Classes="h1" IsVisible="{Binding IsLoading}" />
+            <ProgressBar IsIndeterminate="True" IsVisible="{Binding IsLoading}" />
+            <TextBlock Text="Could not open the library" Classes="h1" IsVisible="{Binding HasLoadError}" />
+            <SelectableTextBlock Text="{Binding LoadError}" Foreground="IndianRed" TextWrapping="Wrap" IsVisible="{Binding HasLoadError}" />
+            <TextBlock Classes="hint" IsVisible="{Binding HasLoadError}" Text="Check the locations in the settings." />
+            <ItemsControl ItemsSource="{Binding LoadLog}">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate x:DataType="x:String">
+                        <TextBlock Text="{Binding}" Classes="hint" />
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </StackPanel>
+
+        <!-- Search -->
+        <DockPanel IsVisible="{Binding IsReady}">
+            <DockPanel DockPanel.Dock="Top" Margin="0,0,0,8">
+                <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" Spacing="8" Margin="8,0,0,0">
+                    <Button Content="Import Traktor collection" Command="{Binding ImportCommand}"
+                            ToolTip.Tip="Import tracks and playlists from the configured collection.nml" />
+                </StackPanel>
+                <TextBox x:Name="SearchBox" Text="{Binding Query}"
+                         PlaceholderText="Search artist, title, release, comment, tags, key…   (artist:  title:  release:  tag:  key:  path:  &quot;exact phrase&quot;)">
+                    <TextBox.InnerRightContent>
+                        <Button Content="✕" Command="{Binding ClearQueryCommand}" Background="Transparent" Padding="8,0" />
+                    </TextBox.InnerRightContent>
+                </TextBox>
+            </DockPanel>
+
+            <DockPanel DockPanel.Dock="Bottom" Margin="0,8,0,0">
+                <ProgressBar DockPanel.Dock="Right" Width="200" IsVisible="{Binding IsImporting}"
+                             Minimum="0" Maximum="{Binding ImportMaximum}" Value="{Binding ImportProgress}" Margin="8,0,0,0" />
+                <TextBlock DockPanel.Dock="Left" Text="{Binding ResultSummary}" FontWeight="SemiBold" Margin="0,0,16,0" />
+                <TextBlock Text="{Binding Status}" Classes="hint" TextTrimming="CharacterEllipsis" TextWrapping="NoWrap" />
+            </DockPanel>
+
+            <DataGrid x:Name="ResultsGrid"
+                      ItemsSource="{Binding Results}"
+                      SelectedItem="{Binding SelectedTrack}"
+                      IsReadOnly="True"
+                      CanUserSortColumns="True"
+                      CanUserResizeColumns="True"
+                      SelectionMode="Single"
+                      GridLinesVisibility="Horizontal">
+                <DataGrid.Columns>
+                    <DataGridTextColumn x:DataType="vm:TrackRowViewModel" Header="" Binding="{Binding FileStatus}" Width="36" CanUserSort="False" />
+                    <DataGridTextColumn x:DataType="vm:TrackRowViewModel" Header="Artist" Binding="{Binding Artist}" Width="2*" />
+                    <DataGridTextColumn x:DataType="vm:TrackRowViewModel" Header="Title" Binding="{Binding Title}" Width="3*" />
+                    <DataGridTextColumn x:DataType="vm:TrackRowViewModel" Header="Release" Binding="{Binding Release}" Width="2*" />
+                    <DataGridTextColumn x:DataType="vm:TrackRowViewModel" Header="#" Binding="{Binding TrackNumberText}" SortMemberPath="TrackNumber" Width="55" />
+                    <DataGridTextColumn x:DataType="vm:TrackRowViewModel" Header="BPM" Binding="{Binding BpmText}" SortMemberPath="Bpm" Width="75" />
+                    <DataGridTextColumn x:DataType="vm:TrackRowViewModel" Header="Key" Binding="{Binding KeyText}" SortMemberPath="KeySort" Width="70" />
+                    <DataGridTextColumn x:DataType="vm:TrackRowViewModel" Header="Rank" Binding="{Binding Stars}" SortMemberPath="Ranking" Width="90" />
+                    <DataGridTextColumn x:DataType="vm:TrackRowViewModel" Header="Imported" Binding="{Binding ImportDateText}" SortMemberPath="ImportDate" Width="115" />
+                </DataGrid.Columns>
+            </DataGrid>
+        </DockPanel>
+    </Grid>
+</UserControl>

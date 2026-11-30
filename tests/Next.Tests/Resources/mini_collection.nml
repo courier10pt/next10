@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<NML VERSION="19">
+	<HEAD COMPANY="www.native-instruments.com" PROGRAM="Traktor"/>
+	<MUSICFOLDERS/>
+	<COLLECTION ENTRIES="8560">
+		<ENTRY ARTIST="4 Hero" AUDIO_ID="AVMAAAAhEiEhEyETJXQhAAESIhAAADVnMRABEBIgAAAAIhEREjMiEzNkd1ZoWGiH/J7+uP/Yr/uM/6j/+o/8ff3W78mv/XvP/f/8z/6N/6af3t/9z+/J7+iZ/u//2+/avvx5rsv/7czsjP+2n97f/vq/2P/5nf///9vf/c/9m9/////N/5z/qL3f//ze79r/2qv9z///7/2//avv////7f2r77adzu79zt/Z7/qZ/+3//t/7r/yKvP3P3+3+vv/r7//u/u7//f/9zd3M/t7/793+/P/97+/v+6u/+K7/6/7O7+j/+4n/jO/938yu/P7fl8/pnf3/39i9x1QzIhAAAA==" LOCK="1" LOCK_MODIFICATION_TIME="2017-05-16T07:09:59" MODIFIED_DATE="2023/1/10" MODIFIED_TIME="76966" TITLE="Conceptions">
+			<LOCATION DIR="/:music/:releases/:4-hero---creating-patterns/:" FILE="01---4-hero---conceptions.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="Creating Patterns" TRACK="1"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="1411200" FILESIZE="37813" FLAGS="16" GENRE="Dance" IMPORT_DATE="2014/5/28" KEY="6d" PLAYTIME="339" PLAYTIME_FLOAT="339.000000" RELEASE_DATE="2001/1/1"/>
+			<TEMPO BPM="154.076004" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="2.054420" PEAK_DB="0.010344" PERCEIVED_DB="2.054420"/>
+			<MUSICAL_KEY VALUE="11"/>
+			<CUE_V2 DISPL_ORDER="0" HOTCUE="0" LEN="0.000000" NAME="AutoGrid" REPEATS="-1" START="303.533000" TYPE="4"/>
+		</ENTRY>
+		<ENTRY ARTIST="4 Hero" AUDIO_ID="ARcUaFd2V4Y1RDZnh1RFd2Zladi8+Yy5mcmZyYnMraiczIe7vKm8vJ7dmmeduryZq7qrq6zLq6uc26ye3duO+4mru9upzJqZq1JUREVGREMzNCMxMyIWd1Q0NGRlRiRlZumtbafd3GuGqJd/7un9v+366Yub6vuvf8n/7o/Yy6qP3dn9rv/76Zy7vf3fz/z//o6J2rl/7ej93/7r/azLyfzej9v+7J6Z67h/vPv9z//r6a68rf//r/z/7q6Z2rmvzej8v+7t/a26u/utv8v+7Z6ayqh/uuj7v+/H6L2YiP3df7v+7Z6I2rufvfv7v/7b/Lu5d3Z7hkJDVURDU0MQAA==" LOCK="1" LOCK_MODIFICATION_TIME="2017-05-16T07:09:59" MODIFIED_DATE="2023/1/10" MODIFIED_TIME="76773" TITLE="Time">
+			<LOCATION DIR="/:music/:releases/:4-hero---creating-patterns/:" FILE="02---4-hero---time.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="Creating Patterns" TRACK="2"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="1411200" COMMENT=" " FILESIZE="31542" FLAGS="16" GENRE="Dance" IMPORT_DATE="2014/5/28" KEY="2m" PLAYTIME="279" PLAYTIME_FLOAT="278.893341" RELEASE_DATE="2001/1/1"/>
+			<TEMPO BPM="166.537994" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="1.200800" PEAK_DB="0.299329" PERCEIVED_DB="1.200800"/>
+			<MUSICAL_KEY VALUE="16"/>
+			<CUE_V2 DISPL_ORDER="0" HOTCUE="0" LEN="0.000000" NAME="AutoGrid" REPEATS="-1" START="399.700000" TYPE="4"/>
+		</ENTRY>
+		<ENTRY ARTIST="4hero" AUDIO_ID="AZ9OzM3Py9u9vujtzNz9rbvc343czc7J/M3N+ty86+6fzd3fzNvOvujt3Nz9vbzb357czc/q683N+v///v/f7//v7///7/7+//7/7//+/9/v/9/+//////7//f/P/////+//7/7+/+v+zO/+/9///+/+/////f///v/f///v7///7/39//7+///+/9/v/9/oesqZyYbMqrrf/////+//7/3+//7/7v/+/9/v///+/v////7//v/v3//v7///7/78///+7//////f/+/oesmIyYe5hoZ2e7qtq6/sqoh3uXa6hqqIl4d7p2uoerh4mYjKhpp2i5d2beyqeGMyERAAAA==" MODIFIED_DATE="2023/1/10" MODIFIED_TIME="76906" TITLE="Golden Solitude">
+			<LOCATION DIR="/:music/:releases/:4-hero---creating-patterns/:" FILE="03---4-hero---golden-solitude.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="Creating Patterns" TRACK="3"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="1411200" FILESIZE="48272" GENRE="Dance" IMPORT_DATE="2014/5/28" KEY="12d" PLAYTIME="416" PLAYTIME_FLOAT="415.293335" RELEASE_DATE="2006/1/1"/>
+			<TEMPO BPM="137.062119" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="0.312294" PEAK_DB="0.354653" PERCEIVED_DB="0.312294"/>
+			<MUSICAL_KEY VALUE="5"/>
+		</ENTRY>
+		<ENTRY ARTIST="4 Hero" AUDIO_ID="AWoCMzQyQyMzQjQkMzNDMyNCMyMyMyQzMzMjM0RFZ3d2d3dmd3d3d3V3d3aHeFd2d2d3dnhnd3eHV8ramJiXfJ2pmoh4v/14iYiPrbeoh4n623rKd528uKioecy6e4l4nv+YmJiOzcmKiIf73JjLl42uqYmJeNraiamIjP/YqJma+tuLiYmvvbm9qHvcy5qKmavcytrMmv/8vr3a28yr3O2tzcqu/+vr7KzL2q2uycy8qc7vvc3Mvr256+yr28uc7/zO3szr273O7L7N2r7/3OzNvs7a3d677Ny7//6/z9vczKvr/L/u7s//++zcvOvMvb7bvc3Kz//IinUzMzIQAA==" LOCK="1" LOCK_MODIFICATION_TIME="2017-05-16T07:09:59" MODIFIED_DATE="2023/1/10" MODIFIED_TIME="76906" TITLE="Twothesme">
+			<LOCATION DIR="/:music/:releases/:4-hero---creating-patterns/:" FILE="04---4-hero---twothesme.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="Creating Patterns" TRACK="4"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="1411200" FILESIZE="41603" FLAGS="16" GENRE="Dance" IMPORT_DATE="2014/5/28" KEY="7d" PLAYTIME="362" PLAYTIME_FLOAT="361.959991" RELEASE_DATE="2001/1/1"/>
+			<TEMPO BPM="123.699997" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="1.411520" PEAK_DB="0.543909" PERCEIVED_DB="1.411520"/>
+			<MUSICAL_KEY VALUE="6"/>
+			<CUE_V2 DISPL_ORDER="0" HOTCUE="0" LEN="0.000000" NAME="AutoGrid" REPEATS="-1" START="1039.690000" TYPE="4"/>
+		</ENTRY>
+		<ENTRY ARTIST="4 Hero" AUDIO_ID="ASoCMjIkEiEyIyEhIiNEI1OLdDRTJErd2Uqq1d3Nuqm9Xu7ru6zF7d2aicydurqqiamsu6qoqZu5ybupvf/NvMrP///XmZ5r3ex6mubN3trLq6/t3KzMyc+ruqmbnPu6qZuq7r2rqqqu7Nrdq9///pm56a7e2LvPnuvde7z4vO/Jqc6ey6nb7//tyrzN/+/9q9nO/+y57Lz9uqe6u5qprKyruLmt29vNq6y93726ut6bloitbczZmXjl26uGlqxdy8Zpa8Xqie/73v/v7//+////7Lr/7srLuozsuauamL3sq9zbr++6yqy7//yqy6iKqYdnd3Z4h1ZnZlVWZkEAAA==" LOCK="1" LOCK_MODIFICATION_TIME="2017-05-16T07:09:59" MODIFIED_DATE="2023/1/10" MODIFIED_TIME="76906" TITLE="Another Day">
+			<LOCATION DIR="/:music/:releases/:4-hero---creating-patterns/:" FILE="05---4-hero---another-day.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="Creating Patterns" TRACK="5"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="1411200" FILESIZE="34836" FLAGS="16" GENRE="Dance" IMPORT_DATE="2014/5/28" KEY="8m" PLAYTIME="298" PLAYTIME_FLOAT="297.573334" RELEASE_DATE="2001/1/1"/>
+			<TEMPO BPM="150.434006" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="1.286540" PEAK_DB="0.559444" PERCEIVED_DB="1.286540"/>
+			<MUSICAL_KEY VALUE="22"/>
+			<CUE_V2 DISPL_ORDER="0" HOTCUE="0" LEN="0.000000" NAME="AutoGrid" REPEATS="-1" START="197.931000" TYPE="4"/>
+		</ENTRY>
+		<ENTRY ARTIST="4hero" AUDIO_ID="ATgpqpq3mGibu6mrepa6y6ur15h5rcupq4qXu8uXqqepmpuqiqp7mdrbq5vImFqMurrNq6nLzKmauambraqIq5ynquuaq8qqnM2qmJqrmLjLvKu5zs3vq7q7nMve/Lurud3O/7u8up7c7fyZianMzf+pmZmt3Nq/mnNqqYqte6i6u5ms2ZqKu5iLzbuYqqqqre+7u7nN3O+ruquczN79u6upzN7//tvcnM7+/Lu7usvN/+rMy63f7u+rqqm9yu+7qLqdy739ioqYzc3/2qq6rczO/aqap5qb/9iYmIq7rc6qipisyt65qJmKu639momYnLvfyHVUMzMiIRAAAAAAAA==" MODIFIED_DATE="2023/1/10" MODIFIED_TIME="76844" TITLE="Hold It Down">
+			<LOCATION DIR="/:music/:releases/:4-hero---creating-patterns/:" FILE="06---4-hero---hold-it-down.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="Creating Patterns" TRACK="6"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="1411200" FILESIZE="36021" GENRE="Dance" IMPORT_DATE="2014/5/28" KEY="1m" PLAYTIME="312" PLAYTIME_FLOAT="311.853333" RELEASE_DATE="2006/1/1"/>
+			<TEMPO BPM="120.114418" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="-0.136780" PEAK_DB="0.053710" PERCEIVED_DB="-0.136780"/>
+			<MUSICAL_KEY VALUE="21"/>
+		</ENTRY>
+		<ENTRY ARTIST="4hero feat. Patricia Marxx" AUDIO_ID="ARsVSHR2VoiLhHhlhkhlq2WpeHaKq8dKqHlnmHy2epiXWZqsl6l2hXmX21epiHWZqMl5qalYqH7O7/3t7u/////e3t///v///+7///////39//////797//////t3+///f////7//+/////97//9u9iey8nO/MyK38va/uu9muvMnv/dyK38rL//7Lmuy8r//d2s/83u/svKmuzdrv+8x77s3Lvu///u///////e7v//7v///////////+/f/////+/v//////7+/v///////////////s7f/////9/e//////7d7v//7////v/f/v///t/e7fp3Z2ZUVEVEMyIhEQ==" MODIFIED_DATE="2023/1/10" MODIFIED_TIME="77557" TITLE="Unique">
+			<LOCATION DIR="/:music/:releases/:4-hero---creating-patterns/:" FILE="07---4-hero---unique.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="Creating Patterns" TRACK="7"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="1411200" FILESIZE="33720" GENRE="Dance" IMPORT_DATE="2014/5/28" KEY="12m" PLAYTIME="284" PLAYTIME_FLOAT="283.040009" RELEASE_DATE="2006/1/1"/>
+			<TEMPO BPM="128.120178" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="-0.696999" PEAK_DB="0.032931" PERCEIVED_DB="-0.696999"/>
+			<MUSICAL_KEY VALUE="14"/>
+		</ENTRY>
+		<ENTRY ARTIST="4 Hero" AUDIO_ID="AJ0BFDVFhKy8uprM7Lu83Nnc7rzL28qavM3cy93Mru7M7//uzu797v7+6/3+zb3c6sybvc3Lu97Mnu3bzc2uyt383My827vtzbzr2tutz93Ou727vdzbvL27ubrd7sy97Nre7su72rt9vd3cvN7Nn/3d///u7e39zv7+2/3/zszcy7yMvdzcvN7Nzv3t7b29y+z9zPvb26vez7zs3Nytz9zPzb26zuz83t3O2/3/3fvb27zez8797e3NrbvOvc3LzMvb3t7My/z83NrbzKu8rb7c2829rbvNrKvM28nb3cy8y9ve7erLu5usvs3MzcusrdvdnLu6usrJYzNCICEQAA==" LOCK="1" LOCK_MODIFICATION_TIME="2017-05-16T07:09:59" MODIFIED_DATE="2023/1/10" MODIFIED_TIME="77556" TITLE="Something Nothing">
+			<LOCATION DIR="/:music/:releases/:4-hero---creating-patterns/:" FILE="08---4-hero---something-nothing.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="Creating Patterns" TRACK="8"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="1411200" FILESIZE="18734" FLAGS="16" GENRE="Dance" IMPORT_DATE="2014/5/28" KEY="10d" PLAYTIME="158" PLAYTIME_FLOAT="157.240005" RELEASE_DATE="2001/1/1"/>
+			<TEMPO BPM="115.019997" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="0.545518" PEAK_DB="0.354929" PERCEIVED_DB="0.545518"/>
+			<MUSICAL_KEY VALUE="3"/>
+			<CUE_V2 DISPL_ORDER="0" HOTCUE="0" LEN="0.000000" NAME="AutoGrid" REPEATS="-1" START="261.574000" TYPE="4"/>
+		</ENTRY>
+		<ENTRY ARTIST="4hero" AUDIO_ID="AQ0DVDVUR1REWpeaeMqLh43cy83+3r3u3NvN/s3e/9vcrPy9qsyq2638ram8usmM7L67u7zanfy9q+7cyo3r3rzb3vzOzN263r3Lv9vszvy93d/+////3rmv69zd/s3czcvLu+2+y7/M/M3b3/3P29zv7d/ezcz8zuvf793N++7uzu3/////7t3M/+z8rvu/qv+r///KvrrdrP//7d7f/+3//+7e3+3e///c7+3/7///7f///t64bdqcut2qyL/b3czZuqvMy8uY3L27vbztvP7v3u7t/f7/78//7////e/////+/9vez/7+7N7c3//8ysmt/b2cuJmom7qal1IQAA==" MODIFIED_DATE="2023/1/10" MODIFIED_TIME="77190" TITLE="Ways of Thought">
+			<LOCATION DIR="/:music/:releases/:4-hero---creating-patterns/:" FILE="09---4-hero---ways-of-thought.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="Creating Patterns" TRACK="9"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="1411200" FILESIZE="31394" GENRE="Dance" IMPORT_DATE="2014/5/28" KEY="12m" PLAYTIME="270" PLAYTIME_FLOAT="269.079987" RELEASE_DATE="2006/1/1"/>
+			<TEMPO BPM="130.071945" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="-1.359232" PEAK_DB="0.497750" PERCEIVED_DB="-1.359232"/>
+			<MUSICAL_KEY VALUE="14"/>
+			<CUE_V2 DISPL_ORDER="0" HOTCUE="0" LEN="0.000000" NAME="AutoGrid" REPEATS="-1" START="440.384001" TYPE="4"/>
+		</ENTRY>
+		<ENTRY ARTIST="4 Hero" AUDIO_ID="AVg4qGmmqYqWiduWq8y4mWuXmpqIbNp4m8yqmZuKmqppjsp6rMybl7uLqbl4rbqavMuqqMqqzNuqmcm63cq6msi6q6iq3Km73dm6jLm7q6ic7Kq4eLuarput74qO7Juv/ryqzZy8/Iqu64vP/aup66vM+qnf2brv+rmq57ne16jtx7r/2bmct7q/t5rtqKzvyqqdmazPin3sip7uvKq9nK3+ip/rjM/+rKncm8z7mc/am977qqnZqsz4qO7Iuv/6ybzYuc7Zqu23u+/aup2oq8+pjO2ard68q76bre+LnuyMr/6sqd2cvfyav+uc3/27u+qrzPqo3tm77uQhEREiAA==" LOCK="0" LOCK_MODIFICATION_TIME="2021-11-05T20:34:23" MODIFIED_DATE="2023/1/10" MODIFIED_TIME="76773" TITLE="Eight">
+			<LOCATION DIR="/:music/:releases/:4-hero---creating-patterns/:" FILE="10---4-hero---eight.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="Creating Patterns" TRACK="10"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="1411200" COMMENT=" " FILESIZE="38163" GENRE="Dance" IMPORT_DATE="2014/5/28" KEY="9d" LAST_PLAYED="2021/11/5" PLAYCOUNT="2" PLAYTIME="344" PLAYTIME_FLOAT="343.720001" RELEASE_DATE="2001/1/1"/>
+			<TEMPO BPM="120.074997" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="1.837460" PEAK_DB="0.356310" PERCEIVED_DB="1.837460"/>
+			<MUSICAL_KEY VALUE="8"/>
+			<CUE_V2 DISPL_ORDER="0" HOTCUE="1" LEN="0.000000" NAME="n.n." REPEATS="-1" START="10055.691719" TYPE="4"/>
+		</ENTRY>
+		<ENTRY ARTIST="4 Hero" AUDIO_ID="AW4AAAAAAAFCABVABXVBAUIDIBR1ERIiMRERV0JCE1U3ZUVCQjNUM4h3UyZDhldEUyRDRFNVQzeJdlUkhUaJdYiHVUR3hYhlh6c1VlVVqndWaFZFVlWsiIV0aIeIrMyayJQhOpyby9y9zv3+/7/e///v////////////7///////////3//////////////////////////v///N3u//////iIZEWu7f3c/d//7v/+zv/c3v/+ze2939zs3v/N3v/t3/3//t7M/////////M////////793/6/+9z////93f7N7M3v7f7uzu382/zuzN/83v7s//3v7d3+z87aMhAA==" LOCK="1" LOCK_MODIFICATION_TIME="2017-05-16T07:09:59" MODIFIED_DATE="2023/1/10" MODIFIED_TIME="77261" TITLE="Twelve Tribes">
+			<LOCATION DIR="/:music/:releases/:4-hero---creating-patterns/:" FILE="11---4-hero---twelve-tribes.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="Creating Patterns" TRACK="11"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="1411200" FILESIZE="41934" FLAGS="16" GENRE="Dance" IMPORT_DATE="2014/5/28" KEY="6m" PLAYTIME="367" PLAYTIME_FLOAT="366.279999" RELEASE_DATE="2001/1/1"/>
+			<TEMPO BPM="96.512100" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="-0.090953" PEAK_DB="0.255268" PERCEIVED_DB="-0.090953"/>
+			<MUSICAL_KEY VALUE="20"/>
+			<CUE_V2 DISPL_ORDER="0" HOTCUE="0" LEN="0.000000" NAME="AutoGrid" REPEATS="-1" START="742.877000" TYPE="4"/>
+		</ENTRY>
+		<ENTRY ARTIST="4 Hero" AUDIO_ID="AO8AVkNVZmdmRVdViKiJeKiamImKh5mYmXmoqpeYineZl4h5qLqYqJp4ep3o/939v7v/zvqOyP/s/N6u/6/an7n//fuIiMqvyq+q/v777J/+r6loZZhqiXpphIaIaWaXeph6aojf6v2P/t/N6t/7/+v8r//fzur/+vys+7/v/7/a//3/vPnPze53qHud/57o7838r6v+7/+vyf/c+9+t/6/7v7r97Pndn///2b+J++367J/+r7m/jPvt6uuv/r+Y3p/839v7z/zvmP2P/s+3mnm6/rv8n//fzuv/+v67+6/v/9/r/+z5nfnP7v+/y//++33W37z7d1WJnPy4Zq5xAA==" LOCK="1" LOCK_MODIFICATION_TIME="2017-05-16T07:09:59" MODIFIED_DATE="2023/1/10" MODIFIED_TIME="77556" TITLE="2-bs-74638">
+			<LOCATION DIR="/:music/:releases/:4-hero---creating-patterns/:" FILE="12---4-hero---2-bs-74638.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="Creating Patterns" TRACK="12"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="1411200" FILESIZE="28608" FLAGS="16" GENRE="Dance" IMPORT_DATE="2014/5/28" KEY="2d" PLAYTIME="240" PLAYTIME_FLOAT="239.133331" RELEASE_DATE="2001/1/1"/>
+			<TEMPO BPM="103.008003" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="0.685093" PEAK_DB="1.221550" PERCEIVED_DB="0.685093"/>
+			<MUSICAL_KEY VALUE="7"/>
+			<CUE_V2 DISPL_ORDER="0" HOTCUE="0" LEN="0.000000" NAME="AutoGrid" REPEATS="-1" START="576.489000" TYPE="4"/>
+		</ENTRY>
+		<ENTRY ARTIST="4 Hero" AUDIO_ID="AWwCdbapiodoa3iXi6qnmrnJqXq7i5t4upmouJuau8yLu7y8qrq5qLq7q7y8q7mXmqq93N3///7/6//+7+zN/9//zO/4NY+qzMuryru7zLy8u6vc3aq9zszbu+zNvLybzPzdzL2829y5ztzO/u/8ze/8zuv+/+3vve//zN7e3/pGmpmZrJmrqnm5mrqpuqm6mY25u6yt3KzLu92629zNy52tvNzM3PvezP3Nzt3fy73u3/3c7bmJu5q8vP////////////3v////3/////7////8/////+/////v///////////e//zf/c//7/3t/+//zO//////////7//6QhEAAA==" LOCK="1" LOCK_MODIFICATION_TIME="2017-05-16T07:09:59" MODIFIED_DATE="2023/1/10" MODIFIED_TIME="77239" TITLE="Les Fleur">
+			<LOCATION DIR="/:music/:releases/:4-hero---creating-patterns/:" FILE="13---4-hero---les-fleur.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="Creating Patterns" TRACK="13"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="1411200" FILESIZE="43457" FLAGS="16" GENRE="Dance" IMPORT_DATE="2014/5/28" KEY="10d" PLAYTIME="365" PLAYTIME_FLOAT="364.480011" RELEASE_DATE="2001/1/1"/>
+			<TEMPO BPM="153.037003" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="-1.802660" PEAK_DB="0.253085" PERCEIVED_DB="-1.802660"/>
+			<MUSICAL_KEY VALUE="3"/>
+			<CUE_V2 DISPL_ORDER="0" HOTCUE="0" LEN="0.000000" NAME="AutoGrid" REPEATS="-1" START="884.575000" TYPE="4"/>
+		</ENTRY>
+		<ENTRY ARTIST="4 Hero" AUDIO_ID="AWQBMzM0QzNYZVVWZkZ2ZWZVVDNmVFRFVUSLybq4usqaysq5ucqc7MnL68qb7fzK7MiL7Ozc/dq///7c/fzN/v/+///+/v///M7P//q//Pzv//7v263f7Ovc3e257Oq92/7K68vaq8ua6sqry9q66srd3Mm87Nve7P2u/u3+28y97MvO3dy83dve/v/f/u//////7N3//97f773f/8z+7rfN3srd2r7/7//7v+3szdzdzt///////u3uz//+3///7//+7+//////7///yqhlZmRVRDNENIZWRERERFRVVVNERFRCNEREVWZUM0fXZTMzZ0R+/rhVd0MiIhEAAAAAAA==" LOCK="1" LOCK_MODIFICATION_TIME="2017-05-16T07:09:59" MODIFIED_DATE="2023/1/10" MODIFIED_TIME="76952" TITLE="The Day Of The Greys">
+			<LOCATION DIR="/:music/:releases/:4-hero---creating-patterns/:" FILE="14---4-hero---the-day-of-the-greys.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="Creating Patterns" TRACK="14"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="1411200" FILESIZE="39879" FLAGS="16" GENRE="Dance" IMPORT_DATE="2014/5/28" KEY="3m" PLAYTIME="356" PLAYTIME_FLOAT="355.720001" RELEASE_DATE="2001/1/1"/>
+			<TEMPO BPM="114.674004" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="0.798320" PEAK_DB="0.035593" PERCEIVED_DB="0.798320"/>
+			<MUSICAL_KEY VALUE="23"/>
+			<CUE_V2 DISPL_ORDER="0" HOTCUE="0" LEN="0.000000" NAME="AutoGrid" REPEATS="-1" START="890.832000" TYPE="4"/>
+		</ENTRY>
+		<ENTRY ARTIST="4 Hero" AUDIO_ID="ASs/25uZnMzMuL/8rOzb3szPzc7Oztyq3Mru7O7e7+/e7s7t/v3t7/7e3d/u7v39/tvv/c/u3v/u7u7929//3+7f/77/u77bv/7f/b/9zf/c//7v7N/9zvyouZnM28p3ru7f3t/vzeyc3Nzt7d7evs3M7t78/P773tvP3c3ty+3c/9zO7c7Lnd2u/tu+y5/+7/y+/bz/2///7/zP/M7+zNuqz/7u7v/+/+2+7r7//e3s7/zOz//u3f////ve3u+r3u/f/97//v/tz9zezc3czvzM3cyv3r/9zf3M////7c/97/////7+y7l3ZlVEMiIREAAAAAAAAAAAAAAAAAAAAA==" LOCK="1" LOCK_MODIFICATION_TIME="2017-05-16T07:09:59" MODIFIED_DATE="2023/1/10" MODIFIED_TIME="77261" TITLE="2000 Black">
+			<LOCATION DIR="/:music/:releases/:4-hero---creating-patterns/:" FILE="15---4-hero---2000-black.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="Creating Patterns" TRACK="15"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="1411200" FILESIZE="33219" FLAGS="16" GENRE="Dance" IMPORT_DATE="2014/5/28" KEY="6m" PLAYTIME="300" PLAYTIME_FLOAT="299.200012" RELEASE_DATE="2001/1/1"/>
+			<TEMPO BPM="93.033997" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="-0.570536" PEAK_DB="0.356310" PERCEIVED_DB="-0.570536"/>
+			<MUSICAL_KEY VALUE="20"/>
+			<CUE_V2 DISPL_ORDER="0" HOTCUE="0" LEN="0.000000" NAME="AutoGrid" REPEATS="-1" START="314.565000" TYPE="4"/>
+		</ENTRY>
+		<ENTRY ARTIST="Abdulla Rashim" AUDIO_ID="ANJt7+7+/v7/7+/v7/7+/v7/7+/v7/7+/v//7+/v//7+////7+/+//7+/+/v7//+/v7//+/v7////v7////v/////v/////////+/////+/////+///v/////v///////////v/////////////////v/////v/////v//////////////7/////7////////////////////+/////+/////+/////+/////+/////+/////+/////+/////////////////////v////////////////////7+////7///////////7+/sy9q7u6mYZVVVQzMyIiEREAAAAAAAAA==" MODIFIED_DATE="2022/9/17" MODIFIED_TIME="49943" TITLE="Ultimate Reality">
+			<LOCATION DIR="/:music/:releases/:abdulla-rashim---a-shell-of-speed/:" FILE="01---abdulla-rashim---ultimate-reality.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="A Shell of Speed" TRACK="1"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="832000" COMMENT=" " COVERARTID="098/CPUEG3C1ZRKG3CPRKABNAPH2PUBD" FILESIZE="21478" FLAGS="10" IMPORT_DATE="2016/8/7" KEY="3d" PLAYTIME="210" PLAYTIME_FLOAT="210.000000" RELEASE_DATE="2015/1/1"/>
+			<TEMPO BPM="124.333435" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="2.730080" PEAK_DB="0.097830" PERCEIVED_DB="2.730080"/>
+			<MUSICAL_KEY VALUE="2"/>
+		</ENTRY>
+		<ENTRY ARTIST="Abdulla Rashim" AUDIO_ID="AYWv/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////6mZmGMQAA==" MODIFIED_DATE="2023/1/10" MODIFIED_TIME="75713" TITLE="A Shell of Speed">
+			<LOCATION DIR="/:music/:releases/:abdulla-rashim---a-shell-of-speed/:" FILE="02---abdulla-rashim---a-shell-of-speed.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="A Shell of Speed" TRACK="2"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="1024000" COMMENT=" " COVERARTID="098/CPUEG3C1ZRKG3CPRKABNAPH2PUBD" FILESIZE="48749" FLAGS="2" IMPORT_DATE="2016/8/7" KEY="4m" PLAYTIME="389" PLAYTIME_FLOAT="388.571442" RELEASE_DATE="2015/1/1"/>
+			<TEMPO BPM="125.999840" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="3.028511" PEAK_DB="0.097830" PERCEIVED_DB="3.028511"/>
+			<MUSICAL_KEY VALUE="18"/>
+			<CUE_V2 DISPL_ORDER="0" HOTCUE="0" LEN="0.000000" NAME="AutoGrid" REPEATS="-1" START="1455.038309" TYPE="4"/>
+		</ENTRY>
+		<ENTRY ARTIST="Abdulla Rashim" AUDIO_ID="AZ+f/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////+gQAA==" MODIFIED_DATE="2023/1/10" MODIFIED_TIME="75713" TITLE="Scania Floods">
+			<LOCATION DIR="/:music/:releases/:abdulla-rashim---a-shell-of-speed/:" FILE="03---abdulla-rashim---scania-floods.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="A Shell of Speed" TRACK="3"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="932000" COMMENT=" " COVERARTID="098/CPUEG3C1ZRKG3CPRKABNAPH2PUBD" FILESIZE="47449" FLAGS="2" IMPORT_DATE="2016/8/7" KEY="11m" LAST_PLAYED="2019/10/18" PLAYCOUNT="1" PLAYTIME="416" PLAYTIME_FLOAT="415.238098" RELEASE_DATE="2015/1/1"/>
+			<TEMPO BPM="125.999825" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="-0.335899" PEAK_DB="0.098099" PERCEIVED_DB="-0.335899"/>
+			<MUSICAL_KEY VALUE="19"/>
+			<CUE_V2 DISPL_ORDER="0" HOTCUE="0" LEN="0.000000" NAME="AutoGrid" REPEATS="-1" START="17.421816" TYPE="4"/>
+		</ENTRY>
+		<ENTRY ARTIST="Abdulla Rashim" AUDIO_ID="AUxrzLzLzLvLvMvMvMy8y7y7y7u7vLzLzMy7u7u8vMvMu8y8y7y7u7zLvLu7zMvMu8u8vMy8y8y8y8vLzLzLzMvMzMzMvMzMzMzMy8zMzMzLzMzMzMvMvMvMzMy8zMzMzczLzN3LzM3MvMzdzMzM3My8zMy8zLzLzM3cvMzMvMzN3MzMzdzLzM3LzM3czMzdzMzM3My7zMy8zN3MzM3czMzNzMzMy6qqq7mIiIiHiIrMzLzNzMzMzMvMzdzMzMzMzMzczMzN3MzM3MzMy8zMy8zMzM3czLzN3LzM3cvMzMzMzM3MzMzLzLzLzMzM3MvMvMzMzMzMzMzMy7zLvLu7uw==" MODIFIED_DATE="2023/1/10" MODIFIED_TIME="75713" TITLE="Ador Tracers">
+			<LOCATION DIR="/:music/:releases/:abdulla-rashim---a-shell-of-speed/:" FILE="04---abdulla-rashim---ador-tracers.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="A Shell of Speed" TRACK="4"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="898000" COMMENT=" " COVERARTID="098/CPUEG3C1ZRKG3CPRKABNAPH2PUBD" FILESIZE="36538" FLAGS="2" IMPORT_DATE="2016/8/7" KEY="7m" LAST_PLAYED="2022/8/18" PLAYCOUNT="5" PLAYTIME="332" PLAYTIME_FLOAT="331.554169" RELEASE_DATE="2015/1/1"/>
+			<TEMPO BPM="127.399666" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="3.134491" PEAK_DB="0.098099" PERCEIVED_DB="3.134491"/>
+			<MUSICAL_KEY VALUE="15"/>
+			<CUE_V2 DISPL_ORDER="0" HOTCUE="0" LEN="0.000000" NAME="AutoGrid" REPEATS="-1" START="18.296914" TYPE="4"/>
+		</ENTRY>
+		<ENTRY ARTIST="Abdulla Rashim" AUDIO_ID="AOO8YzQ0/3QzRN+lRERPtURVb/dmVW/5dmd9/IiIiP2ZmZn/qpmZ/7qZmd/ZmZm/6ZmZn/qpmZ/8qZmt/Zmamf6pqZm5mpma/8qZms/pmamf6aqZr/upma/8qZqc/qqqqf+qqpr/uqmq/9qqqs/qqqm/+qqqrvuqqq/9qaqs/6qqmf+qqZrfupqq79qqqb/6qpmf+qmZr/ypmq79qqqb/6qpmv+6qar/yqqq39qaqb/6qqqv+6qarPypqq3+qqqb/6qpme+6mqrPyqqqz+qqqb/6qqmu+6mar/2qqpz+qqqa/6qpmd+6mqq/2pqpnJqqqZyZqpmrqpiZl2QyEQAAAA==" MODIFIED_DATE="2023/1/10" MODIFIED_TIME="75713" TITLE="Separation of Senses">
+			<LOCATION DIR="/:music/:releases/:abdulla-rashim---a-shell-of-speed/:" FILE="05---abdulla-rashim---separation-of-senses.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="A Shell of Speed" TRACK="5"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="869000" COMMENT=" " COVERARTID="098/CPUEG3C1ZRKG3CPRKABNAPH2PUBD" FILESIZE="24251" FLAGS="2" IMPORT_DATE="2016/8/7" KEY="8m" LAST_PLAYED="2022/2/13" PLAYCOUNT="1" PLAYTIME="228" RELEASE_DATE="2015/1/1"/>
+			<TEMPO BPM="130.000320" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="0.010651" PEAK_DB="0.098099" PERCEIVED_DB="0.010651"/>
+			<MUSICAL_KEY VALUE="22"/>
+			<CUE_V2 DISPL_ORDER="0" HOTCUE="0" LEN="0.000000" NAME="n.n." REPEATS="-1" START="18.866213" TYPE="4"/>
+		</ENTRY>
+		<ENTRY ARTIST="Abdulla Rashim" AUDIO_ID="AaR+7u3e7u7u7v7t3u7u7v7t7d7u7u7u7t3e/u7u7u7d7u7u7+7u7e7u7u7u7d7+7u7u7u7u/u7u/u7t3u7u/v/u7u/+7v///////+///////////////////////////////////////////////////v///////////////////////////////////+//////////////////////////7v///////////////t7v/////////////////v/////////////////v////////7////////+7//v////7v////////////////7u//7u7u3d3e7d3e3d3c7tzccQ==" MODIFIED_DATE="2023/1/10" MODIFIED_TIME="75713" TITLE="Red Pool">
+			<LOCATION DIR="/:music/:releases/:abdulla-rashim---a-shell-of-speed/:" FILE="06---abdulla-rashim---red-pool.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="A Shell of Speed" TRACK="6"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="974000" COMMENT=" " COVERARTID="098/CPUEG3C1ZRKG3CPRKABNAPH2PUBD" FILESIZE="50089" FLAGS="2" IMPORT_DATE="2016/8/7" KEY="4m" PLAYTIME="420" PLAYTIME_FLOAT="419.764709" RELEASE_DATE="2015/1/1"/>
+			<TEMPO BPM="85.000404" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="2.272057" PEAK_DB="0.097830" PERCEIVED_DB="2.272057"/>
+			<MUSICAL_KEY VALUE="18"/>
+		</ENTRY>
+		<ENTRY ARTIST="Abdulla Rashim" AUDIO_ID="AZ+f//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////x0IRAAAA==" MODIFIED_DATE="2023/1/10" MODIFIED_TIME="75713" TITLE="Crossing Qalandiya">
+			<LOCATION DIR="/:music/:releases/:abdulla-rashim---a-shell-of-speed/:" FILE="07---abdulla-rashim---crossing-qalandiya.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="A Shell of Speed" TRACK="7"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="775000" COMMENT=" " COVERARTID="098/CPUEG3C1ZRKG3CPRKABNAPH2PUBD" FILESIZE="39443" FLAGS="2" IMPORT_DATE="2016/8/7" KEY="9m" LAST_PLAYED="2019/10/18" PLAYCOUNT="1" PLAYTIME="415" PLAYTIME_FLOAT="414.720001" RELEASE_DATE="2015/1/1"/>
+			<TEMPO BPM="125.000053" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="1.212410" PEAK_DB="0.097830" PERCEIVED_DB="1.212410"/>
+			<MUSICAL_KEY VALUE="17"/>
+			<CUE_V2 DISPL_ORDER="0" HOTCUE="0" LEN="0.000000" NAME="AutoGrid" REPEATS="-1" START="138.758138" TYPE="4"/>
+		</ENTRY>
+		<ENTRY ARTIST="Abdulla Rashim" AUDIO_ID="AWfP//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////7Lv///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////3Kl0EA==" MODIFIED_DATE="2023/1/10" MODIFIED_TIME="75713" TITLE="Internal Fall">
+			<LOCATION DIR="/:music/:releases/:abdulla-rashim---a-shell-of-speed/:" FILE="08---abdulla-rashim---internal-fall.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="A Shell of Speed" TRACK="8"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="994000" COMMENT=" " COVERARTID="098/CPUEG3C1ZRKG3CPRKABNAPH2PUBD" FILESIZE="43800" FLAGS="2" IMPORT_DATE="2016/8/7" KEY="2d" PLAYTIME="360" PLAYTIME_FLOAT="359.253479" RELEASE_DATE="2015/1/1"/>
+			<TEMPO BPM="128.599838" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="0.635536" PEAK_DB="0.098099" PERCEIVED_DB="0.635536"/>
+			<MUSICAL_KEY VALUE="7"/>
+		</ENTRY>
+		<ENTRY ARTIST="Abdulla Rashim" AUDIO_ID="AMYAAAAAESNGe77////////////////////////////////v///+///v///////////+/v7v7+/+/v//7+///////////v7+7+/u7f3+7+/v7v7+///////////////+///v7//+/////////////+/+/v//7+7u/v7//+/u/v7//+/v//7///////////////////////7+/u/v3u7+/v/v7+/+/v/v7t7u/v7/7+/////////////////v/v7+/+/v7v3+///v7/7+///////+/v/v7+7+/v/v7//+/v7v797d3Mu7q6qqqrq7u7y7u8u7qpl1UzIREAAAAAAAAA==" MODIFIED_DATE="2022/9/17" MODIFIED_TIME="49942" TITLE="Under This Wasted Sky">
+			<LOCATION DIR="/:music/:releases/:abdulla-rashim---unanimity/:" FILE="01---abdulla-rashim---under-this-wasted-sky.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="Unanimity" TRACK="1"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="860000" COMMENT=" " COVERARTID="101/FT52Q3ASYIKOJC4DYHJUAX4F2FWC" FILESIZE="20938" FLAGS="10" IMPORT_DATE="2016/8/3" KEY="10d" PLAYTIME="198" PLAYTIME_FLOAT="197.538483" RELEASE_DATE="2014/1/1"/>
+			<TEMPO BPM="130.000015" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="2.800171" PEAK_DB="0.098635" PERCEIVED_DB="2.800171"/>
+			<MUSICAL_KEY VALUE="3"/>
+			<CUE_V2 DISPL_ORDER="0" HOTCUE="0" LEN="0.000000" NAME="AutoGrid" REPEATS="-1" START="141.332150" TYPE="4"/>
+		</ENTRY>
+		<ENTRY ARTIST="Abdulla Rashim" AUDIO_ID="ASkH7//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////bqXZlQzM0VUMiIRAAAREAAAAAAA==" MODIFIED_DATE="2023/1/10" MODIFIED_TIME="75713" TITLE="Path Inwards">
+			<LOCATION DIR="/:music/:releases/:abdulla-rashim---unanimity/:" FILE="02---abdulla-rashim---path-inwards.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="Unanimity" TRACK="2"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="602000" COMMENT=" " COVERARTID="101/FT52Q3ASYIKOJC4DYHJUAX4F2FWC" FILESIZE="22024" FLAGS="2" IMPORT_DATE="2016/8/3" KEY="2m" PLAYTIME="297" PLAYTIME_FLOAT="296.975830" RELEASE_DATE="2014/1/1"/>
+			<TEMPO BPM="124.000092" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="2.181480" PEAK_DB="0.098099" PERCEIVED_DB="2.181480"/>
+			<MUSICAL_KEY VALUE="16"/>
+		</ENTRY>
+		<ENTRY ARTIST="Abdulla Rashim" AUDIO_ID="AUkBMiESrMzNzd3d3u7u/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////+7f//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////64ZTIRAAAAAA==" MODIFIED_DATE="2023/3/11" MODIFIED_TIME="71483" TITLE="Red Uprise">
+			<LOCATION DIR="/:music/:releases/:abdulla-rashim---unanimity/:" FILE="03---abdulla-rashim---red-uprise.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="Unanimity" TRACK="3"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="772298" COMMENT=" " COVERARTID="101/FT52Q3ASYIKOJC4DYHJUAX4F2FWC" FILESIZE="31246" FLAGS="14" IMPORT_DATE="2016/8/3" KEY="9m" LAST_PLAYED="2023/3/11" PLAYCOUNT="3" PLAYTIME="330" PLAYTIME_FLOAT="329.032257" RELEASE_DATE="2014/1/1"/>
+			<TEMPO BPM="123.999878" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="3.512009" PEAK_DB="0.098099" PERCEIVED_DB="3.512009"/>
+			<MUSICAL_KEY VALUE="17"/>
+			<CUE_V2 DISPL_ORDER="0" HOTCUE="1" LEN="0.000000" NAME="n.n." REPEATS="-1" START="4854.698412" TYPE="4"/>
+		</ENTRY>
+		<ENTRY ARTIST="Abdulla Rashim" AUDIO_ID="AN8AAAAAABEREiIREiMzIzNEREVVVnd5iIdmZoiHdneId3d3d3iJmYdmZ4d2ZniHd4h3eIiYmIdmaIiId4iId4h4iIiZmYd3iZmHd4h3d4d4iYmZmHd3iIiHiImHeIh4iImZmHZ3iId3iZmHiIiJmJmZmHd4iZiIiJiHeIeIiZqqqYiJmYiIiZiIiIiJiZmZh2Z4mYh3iZmZmIiImamph3iJiIeIiYiIiHiYmZmZiJmZmHd4mYiJh4iIiZqZmZiIh2eJiHd4mZmHd3d2ZmZmVVVVZVZmZVVEVVVERERDQ0REVERDM0Q0RVRERDMyMzM0REMzMyISEREAAAAAAAAAAA==" MODIFIED_DATE="2023/1/10" MODIFIED_TIME="75713" TITLE="No Borders">
+			<LOCATION DIR="/:music/:releases/:abdulla-rashim---unanimity/:" FILE="04---abdulla-rashim---no-borders.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="Unanimity" TRACK="4"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="619000" COMMENT=" " COVERARTID="101/FT52Q3ASYIKOJC4DYHJUAX4F2FWC" FILESIZE="17071" FLAGS="2" IMPORT_DATE="2016/8/3" KEY="12m" PLAYTIME="224" PLAYTIME_FLOAT="223.255829" RELEASE_DATE="2014/1/1"/>
+			<TEMPO BPM="85.916420" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="3.214752" PEAK_DB="0.098635" PERCEIVED_DB="3.214752"/>
+			<MUSICAL_KEY VALUE="14"/>
+		</ENTRY>
+		<ENTRY ARTIST="Abdulla Rashim" AUDIO_ID="Aaq///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////7t3d3d3d3d3d3duXZDIRAAAA==" MODIFIED_DATE="2023/1/10" MODIFIED_TIME="75713" TITLE="Moral Blinds">
+			<LOCATION DIR="/:music/:releases/:abdulla-rashim---unanimity/:" FILE="05---abdulla-rashim---moral-blinds.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="Unanimity" TRACK="5"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="873000" COMMENT=" " COVERARTID="101/FT52Q3ASYIKOJC4DYHJUAX4F2FWC" FILESIZE="45668" FLAGS="2" IMPORT_DATE="2016/8/3" KEY="2d" PLAYTIME="427" PLAYTIME_FLOAT="426.283356" RELEASE_DATE="2014/1/1"/>
+			<TEMPO BPM="124.999802" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="2.529770" PEAK_DB="0.097830" PERCEIVED_DB="2.529770"/>
+			<MUSICAL_KEY VALUE="7"/>
+		</ENTRY>
+		<ENTRY ARTIST="Abdulla Rashim" AUDIO_ID="AYgBNZ7////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////+3Luph3ZVRDMiEREAAAAAAA==" MODIFIED_DATE="2023/1/10" MODIFIED_TIME="75713" TITLE="Afar Depression">
+			<LOCATION DIR="/:music/:releases/:abdulla-rashim---unanimity/:" FILE="06---abdulla-rashim---afar-depression.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="Unanimity" TRACK="6"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="751000" COMMENT=" " COVERARTID="101/FT52Q3ASYIKOJC4DYHJUAX4F2FWC" FILESIZE="36193" FLAGS="2" IMPORT_DATE="2016/8/3" KEY="10m" PLAYTIME="393" PLAYTIME_FLOAT="392.142853" RELEASE_DATE="2014/1/1"/>
+			<TEMPO BPM="112.000092" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="0.817444" PEAK_DB="0.098099" PERCEIVED_DB="0.817444"/>
+			<MUSICAL_KEY VALUE="12"/>
+		</ENTRY>
+		<ENTRY ARTIST="Abdulla Rashim" AUDIO_ID="Aa0AFL///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////+////793u7e3dvcyqmYd3ZlVVQzMzIiIiIiIiIiIhIiIREREREREREAAAAAAA==" MODIFIED_DATE="2023/1/10" MODIFIED_TIME="75713" TITLE="No God">
+			<LOCATION DIR="/:music/:releases/:abdulla-rashim---unanimity/:" FILE="07---abdulla-rashim---no-god.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="Unanimity" TRACK="7"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="795000" COMMENT=" " COVERARTID="101/FT52Q3ASYIKOJC4DYHJUAX4F2FWC" FILESIZE="41843" FLAGS="2" IMPORT_DATE="2016/8/3" KEY="10m" LAST_PLAYED="2019/10/18" PLAYCOUNT="1" PLAYTIME="429" PLAYTIME_FLOAT="428.852478" RELEASE_DATE="2014/1/1"/>
+			<TEMPO BPM="121.999779" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="2.616287" PEAK_DB="0.098099" PERCEIVED_DB="2.616287"/>
+			<MUSICAL_KEY VALUE="12"/>
+			<CUE_V2 DISPL_ORDER="0" HOTCUE="0" LEN="0.000000" NAME="AutoGrid" REPEATS="-1" START="570.994616" TYPE="4"/>
+		</ENTRY>
+		<ENTRY ARTIST="Abdulla Rashim" AUDIO_ID="ARIBERIzamZmZ6dmZmmGZmaIZmZol2ZmiYdnaKmHeIqpiIirqZmry6q6zMurrNu6q727uqzcuru+y7q67burveu7q87LrLz8uru/27vL77u6vfy6u8/bq7v+uqu+/Ku779qrvf26us/bm7v+urq97Ku73sqrrOy6u87Lq7zNurrNzKu727qqvcu7q9y6qq7Lurveq6q87Lu7z8u8u/3Lu77ru7vvy7u8/brLz9uquv67u778u7vf2qus/bq7v+yry+/Kur38qrve25us7bq7zdurq826ur3MqrvMu6u926q727urrdu6u867u7ztu7u9qHZldkQzIzIREREAAAAAAA==" MODIFIED_DATE="2023/1/10" MODIFIED_TIME="75713" TITLE="Nothing Existed">
+			<LOCATION DIR="/:music/:releases/:abdulla-rashim---unanimity/:" FILE="08---abdulla-rashim---nothing-existed.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="Unanimity" TRACK="8"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="679000" COMMENT=" " COVERARTID="101/FT52Q3ASYIKOJC4DYHJUAX4F2FWC" FILESIZE="22937" FLAGS="2" IMPORT_DATE="2016/8/3" KEY="7d" PLAYTIME="275" PLAYTIME_FLOAT="274.085510" RELEASE_DATE="2014/1/1"/>
+			<TEMPO BPM="108.192307" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="1.141266" PEAK_DB="0.098099" PERCEIVED_DB="1.141266"/>
+			<MUSICAL_KEY VALUE="6"/>
+		</ENTRY>
+		<ENTRY ARTIST="Abdulla Rashim" AUDIO_ID="AUAEe////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////2RDMzMiIiIiEREREAAAAAAAAAAAAA==" MODIFIED_DATE="2023/1/10" MODIFIED_TIME="75713" TITLE="Unanimity">
+			<LOCATION DIR="/:music/:releases/:abdulla-rashim---unanimity/:" FILE="09---abdulla-rashim---unanimity.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="Unanimity" TRACK="9"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="850000" COMMENT=" " COVERARTID="101/FT52Q3ASYIKOJC4DYHJUAX4F2FWC" FILESIZE="33452" FLAGS="2" IMPORT_DATE="2016/8/3" KEY="9m" PLAYTIME="321" PLAYTIME_FLOAT="320.314972" RELEASE_DATE="2014/1/1"/>
+			<TEMPO BPM="126.999519" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="3.051704" PEAK_DB="0.097830" PERCEIVED_DB="3.051704"/>
+			<MUSICAL_KEY VALUE="17"/>
+		</ENTRY>
+		<ENTRY ARTIST="Abdulla Rashim &amp; Svreca" AUDIO_ID="AhcpmZmJiJiYmImIiIiYmImJmZmZmZmZmZmZmZmZmZmZmZmZmZmZqZmZmZqZqZmZmpmpmqmqqqqqqqurqrqrqqqqqququqqqqqqqqqqqqqqrq6q6q6uqqqqrqqqqqqqququqqqqqqqqqqqqqqqqqqqqqqqqqqqqamamZmZmZmZmZmpmZmYmImIiIiIiIiYiIq7u7u7u7u6uququrqrq6q6qqqqqqqrqqqqq6qqqqqqqqqqqpqZqZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmJiJiYiImJiIiIiIiIiIiIiIiIiIiYiIiHUyEQAA==" MODIFIED_DATE="2022/9/17" MODIFIED_TIME="49475" TITLE="Bondegatan">
+			<LOCATION DIR="/:music/:releases/:abdulla-rashim-and-svreca---bondegatan/:" FILE="01---abdulla-rashim-and-svreca---bondegatan.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+			<ALBUM TITLE="Bondegatan" TRACK="1"/>
+			<MODIFICATION_INFO AUTHOR_TYPE="user"/>
+			<INFO BITRATE="1003000" COVERARTID="062/43DAW4AGVBVKNB5VAHFUD30GVPYB" FILESIZE="65594" FLAGS="8" IMPORT_DATE="2016/8/7" KEY="4m" LABEL="SEMANTICA 53" LAST_PLAYED="2022/10/22" PLAYCOUNT="10" PLAYTIME="535" PLAYTIME_FLOAT="534.674805" RELEASE_DATE="2013/1/1"/>
+			<TEMPO BPM="132.000076" BPM_QUALITY="100.000000"/>
+			<LOUDNESS ANALYZED_DB="2.946266" PEAK_DB="0.099975" PERCEIVED_DB="3.058824"/>
+			<MUSICAL_KEY VALUE="18"/>
+			<CUE_V2 DISPL_ORDER="0" HOTCUE="0" LEN="0.000000" NAME="AutoGrid" REPEATS="-1" START="502.243459" TYPE="4"/>
+			<CUE_V2 DISPL_ORDER="0" HOTCUE="7" LEN="0.000000" NAME="n.n." REPEATS="-1" START="77774.926069" TYPE="0"/>
+		</ENTRY>
+    <ENTRY ARTIST="E.R.P." AUDIO_ID="Aa0kRVRERERFVVVVVVRVVEVVVVZlVWVVZlVVVmZlV2VWZlVVaot5iquJhammqLeZqbiYWppqm4i7q5qWqaaYuIqauYlZmo7ezdy9zMrs69zczbzcva3erbzN67zKyuzq3czevMysrd2s2937zNrK7dvOzc+93r2t3Lvs3OvN69rNzL69rbzOvarcytva3Mrqyq7Nm5qLi4qKmamnVTNjR4hkVCE9vJ6bzMu6uanc3O287cyuza3Nzevd28rs2tzMrrzMrJzNq8vK68za2czbvb2uvM2trN263NvszNrazdy+zr7Mzr283dvs6+3c69u+zZmKeaurmpappiEAAAAAAA==" MODIFIED_DATE="2022/9/17" MODIFIED_TIME="49989" TITLE="El Camino">
+      <LOCATION DIR="/:music/:tracks/:" FILE="e-r-p----el-camino.flac" VOLUME="M:" VOLUMEID="e2b6792a"/>
+      <ALBUM TITLE="Bleep43 Ep001 Erp/plant43/orphan/jo Johnson" TRACK="1"/>
+      <MODIFICATION_INFO AUTHOR_TYPE="user"/>
+      <INFO BITRATE="759000" COLOR="5" COMMENT=" " COVERARTID="123/1PM5PGBMP2QR3DM3U3NHAAVWKOUA" FILESIZE="39980" FLAGS="8" IMPORT_DATE="2021/10/23" KEY="6m" LAST_PLAYED="2022/4/15" PLAYCOUNT="1" PLAYTIME="430" PLAYTIME_FLOAT="429.183685" RANKING="255" RELEASE_DATE="2012/1/1"/>
+      <TEMPO BPM="133.000153" BPM_QUALITY="100.000000"/>
+      <LOUDNESS ANALYZED_DB="1.087402" PEAK_DB="0.086311" PERCEIVED_DB="1.087402"/>
+      <MUSICAL_KEY VALUE="20"/>
+      <CUE_V2 DISPL_ORDER="0" HOTCUE="2" LEN="0.000000" NAME="n.n." REPEATS="-1" START="115512.016296" TYPE="4"/>
+    </ENTRY>
+  </COLLECTION>
+	<SETS ENTRIES="0">
+	</SETS>
+	<PLAYLISTS>
+		<NODE NAME="$ROOT" TYPE="FOLDER">
+			<SUBNODES COUNT="0">
+			</SUBNODES>
+		</NODE>
+	</PLAYLISTS>
+	<INDEXING>
+	</INDEXING>
+</NML>

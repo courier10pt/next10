@@ -1,0 +1,98 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:Next.App.ViewModels"
+             x:Class="Next.App.Views.TrackDetailsView"
+             x:DataType="vm:TrackDetailsViewModel">
+    <DockPanel>
+        <DockPanel DockPanel.Dock="Top" Margin="0,0,0,8">
+            <Button DockPanel.Dock="Left" Content="← Back" Command="{Binding BackCommand}" VerticalAlignment="Top" Margin="0,0,12,0" HotKey="Escape" />
+            <ToggleButton DockPanel.Dock="Right" Content="Show JSON" IsChecked="{Binding ShowJson}" VerticalAlignment="Top" />
+            <StackPanel>
+                <SelectableTextBlock Text="{Binding Heading}" FontSize="22" FontWeight="SemiBold" TextWrapping="Wrap" />
+                <TextBlock Text="{Binding SubHeading}" Classes="hint" />
+            </StackPanel>
+        </DockPanel>
+
+        <ScrollViewer>
+            <StackPanel Spacing="2" Margin="0,0,16,0">
+                <ItemsControl ItemsSource="{Binding Fields}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate x:DataType="vm:DetailField">
+                            <Grid ColumnDefinitions="160,*" Margin="0,3">
+                                <TextBlock Text="{Binding Label}" Opacity="0.7" />
+                                <SelectableTextBlock Grid.Column="1" Text="{Binding Value}" TextWrapping="Wrap" />
+                            </Grid>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+
+                <StackPanel IsVisible="{Binding HasTags}">
+                    <TextBlock Text="Tags" Classes="h2" />
+                    <ItemsControl ItemsSource="{Binding Tags}">
+                        <ItemsControl.ItemsPanel>
+                            <ItemsPanelTemplate>
+                                <WrapPanel />
+                            </ItemsPanelTemplate>
+                        </ItemsControl.ItemsPanel>
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate x:DataType="x:String">
+                                <Border CornerRadius="10" Padding="10,3" Margin="0,0,6,6"
+                                        Background="{DynamicResource SystemControlBackgroundBaseLowBrush}">
+                                    <TextBlock Text="{Binding}" />
+                                </Border>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </StackPanel>
+
+                <StackPanel IsVisible="{Binding HasFollowUps}">
+                    <TextBlock Text="Follow-ups" Classes="h2" />
+                    <ItemsControl ItemsSource="{Binding FollowUps}">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate x:DataType="vm:FollowUpRow">
+                                <Grid ColumnDefinitions="*,90,2*" Margin="0,2">
+                                    <Button Content="{Binding Description}" HorizontalAlignment="Left"
+                                            Command="{Binding $parent[UserControl].((vm:TrackDetailsViewModel)DataContext).OpenFollowUpCommand}"
+                                            CommandParameter="{Binding}" />
+                                    <TextBlock Grid.Column="1" Text="{Binding Rating}" VerticalAlignment="Center" Margin="8,0" />
+                                    <TextBlock Grid.Column="2" Text="{Binding Remark}" VerticalAlignment="Center" TextWrapping="Wrap" />
+                                </Grid>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </StackPanel>
+
+                <StackPanel IsVisible="{Binding HasPlaylists}">
+                    <TextBlock Text="{Binding PlaylistsHeading}" Classes="h2" />
+                    <ItemsControl ItemsSource="{Binding Playlists}">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate x:DataType="x:String">
+                                <TextBlock Text="{Binding}" Margin="0,1" />
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </StackPanel>
+
+                <StackPanel IsVisible="{Binding HasPlays}">
+                    <TextBlock Text="{Binding PlaysHeading}" Classes="h2" />
+                    <ItemsControl ItemsSource="{Binding Plays}">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate x:DataType="vm:PlayRow">
+                                <Grid ColumnDefinitions="140,70,*" Margin="0,1">
+                                    <TextBlock Text="{Binding PlayedAt}" />
+                                    <TextBlock Grid.Column="1" Text="{Binding Deck}" Opacity="0.7" />
+                                    <TextBlock Grid.Column="2" Text="{Binding Session}" Classes="hint" />
+                                </Grid>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </StackPanel>
+
+                <StackPanel IsVisible="{Binding ShowJson}">
+                    <TextBlock Text="Database record" Classes="h2" />
+                    <SelectableTextBlock Text="{Binding Json}" FontFamily="monospace" />
+                </StackPanel>
+            </StackPanel>
+        </ScrollViewer>
+    </DockPanel>
+</UserControl>
